@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Trained models (Github has a 100MB file limit)
+best_model.pth
+*.pt
+*.h5
+*.keras
+
+# Datasets
+LeapGestRecog/
+*.zip
+*.tar.gz
+*.csv
+
+# Environment and IDE files
+.vscode/
+.env
+venv/
+env/
